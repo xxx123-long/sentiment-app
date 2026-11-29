@@ -1,0 +1,7 @@
+[
+    {"text":"这家饭店味道很好，服务也热情","label":"positive"},
+    {"text":"手机续航很差，经常卡顿","label":"negative"},
+    {"text":"今天天气一般，不冷不热","label":"neutral"},
+    {"text":"课程讲解清晰，收获很大","label":"positive"},
+    {"text":"快递送的很慢，包装还破损了","label":"negative"}
+]
