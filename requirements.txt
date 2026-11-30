@@ -3,4 +3,3 @@ jieba
 pandas
 wordcloud
 scikit-learn
-transformers
